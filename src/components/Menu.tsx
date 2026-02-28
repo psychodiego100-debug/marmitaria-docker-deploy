@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import mealsImage from "@/assets/meals-section.jpg";
 
-const WHATSAPP_URL = "https://wa.me/5500000000000?text=Olá! Gostaria de ver o cardápio completo!";
+const WHATSAPP_URL = "https://wa.me/5598981922306?text=Olá! Gostaria de ver o cardápio completo!";
 
 const menuItems = [
   {

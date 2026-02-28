@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
-const WHATSAPP_URL = "https://wa.me/5500000000000?text=Olá! Gostaria de fazer um pedido!";
+const WHATSAPP_URL = "https://wa.me/5598981922306?text=Olá! Gostaria de fazer um pedido!";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);

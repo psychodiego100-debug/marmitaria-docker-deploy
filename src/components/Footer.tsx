@@ -1,6 +1,6 @@
 import { MapPin, Phone, Instagram } from "lucide-react";
 
-const WHATSAPP_URL = "https://wa.me/5500000000000";
+const WHATSAPP_URL = "https://wa.me/5598981922306";
 
 const Footer = () => {
   return (
