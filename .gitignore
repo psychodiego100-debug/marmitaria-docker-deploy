@@ -1,4 +1,17 @@
+# Dependências
+node_modules/
+
+# Build
+dist/
+
+# Variáveis de ambiente
+.env
+
 # Logs
+*.log
+
+# Sistema
+.DS_Store# Logs
 logs
 *.log
 npm-debug.log*
