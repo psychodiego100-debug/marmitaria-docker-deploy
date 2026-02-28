@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 
-const WHATSAPP_URL = "https://wa.me/5500000000000?text=Olá! Quero fazer meu pedido!";
+const WHATSAPP_URL = "https://wa.me/5598981922306?text=Olá! Quero fazer meu pedido!";
 
 const CTA = () => {
   return (

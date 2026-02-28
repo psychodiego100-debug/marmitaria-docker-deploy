@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import heroImage from "@/assets/hero-food.jpg";
 
-const WHATSAPP_URL = "https://wa.me/5500000000000?text=Olá! Gostaria de saber mais sobre as marmitas!";
+const WHATSAPP_URL = "https://wa.me/5598981922306?text=Olá! Gostaria de saber mais sobre as marmitas!";
 
 const Hero = () => {
   return (
